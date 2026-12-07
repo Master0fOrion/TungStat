@@ -85,7 +85,7 @@ as the port's function, so the PC program finds its own app among the Palm's USB
 see the top of `pc/tungstat.py` and `pc/palmlink.py`. The Palm draws everything itself into a 16-bit offscreen
 window and copies it to the screen.
 
-Sister projects: **TungStat** (PC monitor), **TungSign** (signature pad), **HotTap** (macro pad).
+Sister projects: [**TungStat**](https://github.com/Master0fOrion/TungStat) (PC monitor), [**TungSign**](https://github.com/Master0fOrion/TungSign) (signature pad), [**HotTap**](https://github.com/Master0fOrion/HotTap) (macro pad).
 Each runs on its own; they can be installed side by side.
 
 ## License
