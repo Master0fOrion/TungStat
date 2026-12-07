@@ -1,0 +1,24 @@
+/* TungStat: resources. Fonts are 4-bit alpha bitmaps (Tahoma, pre-rendered) loaded by render.c. */
+FORM ID 1000 AT (0 0 160 160)
+NOFRAME
+BEGIN
+END
+
+ALERT ID 1001
+ERROR
+BEGIN
+  TITLE "TungStat"
+  MESSAGE "Needs a high-density Palm OS 5 device."
+  BUTTONS "OK"
+END
+
+VERSION ID 1 "1.0"
+
+/* palmOne ARMlet (from the StatusBar SDK sample): reads the Tungsten T3 slider position */
+DATA "ARMC" ID 1 "slider_armlet.dat"
+
+ICON "icon.bmp"
+DATA "Font" ID 14 "font_F14.dat"
+DATA "Font" ID 17 "font_B17.dat"
+DATA "Font" ID 117 "font_R17.dat"
+DATA "Font" ID 24 "font_B24.dat"

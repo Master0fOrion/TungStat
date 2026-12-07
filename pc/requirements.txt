@@ -1,0 +1,6 @@
+pyusb>=1.2
+libusb>=1.0.26
+pyserial>=3.5
+pillow>=9
+pystray>=0.19
+psutil

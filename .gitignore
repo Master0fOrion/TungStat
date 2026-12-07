@@ -1,0 +1,10 @@
+# build output
+palm/tungstat
+palm/tungstat.prc
+palm/res/
+palm/res.stamp
+pc/build/
+pc/dist/
+pc/*.spec
+__pycache__/
+*.pyc
