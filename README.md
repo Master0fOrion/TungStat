@@ -4,6 +4,8 @@
 of your Windows PC on a Palm OS 5 handheld (made for the Tungsten T3) sitting in its cradle,
 drawn in the Palm OS 5.2 look: bars, lists and 60-second history graphs.
 
+<table><tr><td align="center"><img src="docs/overview.jpg" width="140" alt="Overview"><br><sub>Overview</sub></td><td align="center"><img src="docs/cpu.jpg" width="140" alt="CPU"><br><sub>CPU</sub></td><td align="center"><img src="docs/gpu.jpg" width="140" alt="GPU"><br><sub>GPU</sub></td><td align="center"><img src="docs/history.jpg" width="140" alt="History"><br><sub>History</sub></td><td align="center"><img src="docs/disks.jpg" width="140" alt="Disks & fans"><br><sub>Disks & fans</sub></td><td align="center"><img src="docs/landscape.jpg" width="140" alt="Landscape"><br><sub>Landscape</sub></td></tr></table>
+
 * Pages: **Overview, CPU** (per-core load, clocks, power, voltages), **GPU**, **History**, **Disks & fans**
 * Portrait, landscape (the T3's rotate button) and the slider (320x320 / 320x448) layouts
 * 5-way or tap to switch pages, tap the page name for a list, tap **USB/BT** to switch the link
@@ -13,7 +15,11 @@ drawn in the Palm OS 5.2 look: bars, lists and 60-second history graphs.
 ## Sensors
 The PC program reads, in this order:
 1. **[HWiNFO](https://www.hwinfo.com/)** with *Settings -> Shared Memory Support* on (best: all temperatures,
-   clocks, power, fans; note that the free version turns shared memory off after 12 hours);
+   clocks, power, fans; note that the free version turns shared memory off after 12 hours). To have it always
+   running, also tick *Auto Start* and *Minimize Main Window / Sensors on Startup*:
+
+   <img src="docs/hwinfo_settings.png" width="600" alt="HWiNFO settings">
+
 2. **[LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)** with
    *Options -> Remote Web Server -> Run* (port 8085);
 3. **psutil** for CPU load, RAM and network (always).
